@@ -1,0 +1,10 @@
+{
+  "title": "真实街区塔防 · 3DTD",
+  "upstream": "ingel81/3dtd",
+  "upstreamRevision": "2a092a2b8d9f21c4826e3377acbcdbf64fe6923c",
+  "status": "project-information",
+  "site": "https://wangxp7.github.io/GoodCase-3DTD/",
+  "license": "https://github.com/ingel81/3dtd/blob/2a092a2b8d9f21c4826e3377acbcdbf64fe6923c/docs/DEVWORLD.md",
+  "sourceSnapshot": "https://github.com/WangXP7/GoodCase.xAI/tree/threejs-source/real-street-tower-defense",
+  "releaseRequirements": "优先单独构建 DevWorld，验证无凭据启动、手动布塔和敌人波次，明确标记地图范围。"
+}
